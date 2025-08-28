@@ -1,3 +1,6 @@
-# Cursor workspace
+# Python template
 
-このフォルダはCursorでの作業用です。
+- Run: `python -m src.main`
+- Test: `pytest`
+- Format: `black .`
+- Lint: `ruff check .`

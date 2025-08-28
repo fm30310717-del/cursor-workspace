@@ -1,0 +1,18 @@
+[project]
+name = "cursor_workspace"
+version = "0.1.0"
+description = "Cursor Python template"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.black]
+line-length = 100
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
